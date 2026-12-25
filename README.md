@@ -1,137 +1,197 @@
-# Ashkan Med
+# Ashkan Med 🏥
+### Modern Healthcare Management & Appointment Platform
 
-A Persian-first, RTL-ready medical appointment discovery and clinic management frontend built with React and Vite.
+<p align="center">
+  <strong>A modern, bilingual healthcare platform designed to simplify patient care, appointment management, and clinic operations.</strong>
+</p>
 
-## Stage 17 — Electronic Prescriptions
+<p align="center">
+  <img src="https://img.shields.io/badge/React-Frontend-61DAFB?logo=react&logoColor=black" alt="React" />
+  <img src="https://img.shields.io/badge/Vite-Build%20Tool-646CFF?logo=vite&logoColor=white" alt="Vite" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/Status-Frontend%20Development-blue" alt="Development Status" />
+  <img src="https://img.shields.io/badge/License-TBD-lightgrey" alt="License" />
+</p>
 
-- Doctor/admin prescription creation with patient, issue date, diagnosis and notes.
-- Multiple medication lines with dose, frequency, duration, quantity and instructions.
-- Patient-scoped prescription list and doctor-wide demo list.
-- Prescription detail view, print action, and demo completion/cancellation states.
-- Local browser persistence using the existing storage utility.
-- Safety notice clarifying that all medication data is illustrative and not a valid prescription.
+---
 
-## Stage 16 — Insurance Management
+## Overview
 
-- Insurance provider directory with add/activate/deactivate actions.
-- Patient policy registration, validity dates, coverage percentage and coverage ceiling.
-- Reimbursement claim submission with estimated coverage calculation and demo review actions.
-- Local browser persistence through the existing storage utility.
-- Responsive Persian-first interface with English labels for primary navigation and notices.
-- Explicit demo-data and coverage-estimate disclaimer.
+**Ashkan Med** is a modern healthcare management platform focused on improving the digital experience for patients, doctors, receptionists, and healthcare administrators.
 
-## Stage 15 — Smart Doctor Recommendations
+The project aims to bring essential healthcare workflows into one intuitive environment, combining appointment management, patient information, clinic operations, and role-based functionality.
 
-- Preference-based doctor matching by specialty, city, visit mode and budget.
-- Transparent match reasons and configurable ranking priorities.
-- Locally saved recommendation preferences (demo only).
-- Responsive, light/dark-aware interface.
-- Clear safety notice: recommendations do not diagnose, triage or prescribe.
+Built with React, Ashkan Med emphasizes maintainable code, modular architecture, responsive design, accessibility, and an adaptable bilingual user experience.
 
-## Run locally
+The frontend is being developed first, with backend integration planned as a subsequent development phase.
+
+## Key Features
+
+### Appointment Management
+- Appointment booking and management.
+- Appointment status handling.
+- Rescheduling and cancellation workflows.
+- Doctor and visit-type selection.
+- Calendar-oriented appointment experience.
+
+### Role-Based Dashboards
+Dedicated interfaces and workflows for:
+- Patients
+- Doctors
+- Receptionists and clinic staff
+- Administrators
+
+### Patient & Clinical Management
+- Patient information management.
+- Electronic medical record interface.
+- Prescription management.
+- Laboratory workflow and results interface.
+- Pharmacy and medication management.
+
+### Clinic Operations
+- Clinic and branch management.
+- Healthcare staff and employee management.
+- Staff schedules and leave management.
+- Insurance management.
+- Financial and invoice interfaces.
+
+### Security-Oriented Frontend Architecture
+- Role-based access control (RBAC).
+- Custom roles and permission management.
+- Module-level permission configuration.
+- Branch-level access scope.
+- User activity and audit log interface.
+
+> Note: Current access-control and authentication behavior is frontend/demo functionality. Production-grade authorization and security enforcement require backend implementation.
+
+### Support & Communication
+- Patient support tickets.
+- Ticket categories and priorities.
+- Ticket assignment and status management.
+- Conversation and reply workflows.
+- Patient satisfaction feedback.
+
+### Analytics & Reporting
+- Dashboard-oriented statistics.
+- Appointment and financial summaries.
+- Operational reporting interfaces.
+- CSV export and printable reports.
+
+### Internationalization & User Experience
+- Persian and English language support.
+- RTL and LTR layouts.
+- Jalali and Gregorian date preferences.
+- Responsive layouts for desktop, tablet, and mobile.
+- Light and dark themes.
+- Search, notifications, and help-center interfaces.
+
+## Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React | Component-based UI development |
+| Vite | Frontend development and build tooling |
+| JavaScript (ES6+) | Application logic |
+| CSS | Responsive styling and design system |
+| LocalStorage | Frontend demo persistence |
+
+## Architecture & Engineering Principles
+
+The project follows a modular frontend architecture intended to support long-term maintainability and future backend integration.
+
+Engineering priorities include:
+
+- Separation of concerns.
+- Reusable UI components.
+- Service-oriented frontend modules.
+- Centralized application state and context.
+- Consistent naming conventions.
+- Reusable design patterns.
+- Responsive and accessible interfaces.
+- Clear separation between UI and business logic.
+- Testable service-level functionality.
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js (LTS recommended)
+- npm
+
+### Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/YOUR_USERNAME/ashkan-med.git
+cd ashkan-med
+```
+
+Install dependencies:
 
 ```bash
 npm install
+```
+
+Start the development server:
+
+```bash
 npm run dev
 ```
 
-Open `http://localhost:5173/#/prescriptions` after signing in as a patient, doctor or admin. Insurance management is at `http://localhost:5173/#/insurance`. Recommendations remain at `http://localhost:5173/#/recommendations`.
+Create a production build:
 
-## Important
+```bash
+npm run build
+```
 
-This is a frontend prototype using mock doctor records and local browser storage. Match percentages are illustrative ranking scores, not clinical quality measures. Authentication, real availability, location-aware ranking, verified reviews, privacy controls and production persistence require a backend and appropriate security review. No real AI model is connected in this stage.
+Preview the production build:
 
+```bash
+npm run preview
+```
 
-## Stage 18 — Telemedicine (Frontend demo)
+## Project Status
 
-- Schedule online consultation sessions with date, time, duration and audio/video preference.
-- Upcoming sessions and consultation history.
-- Demo consultation room with local UI controls for microphone/camera state.
-- Session chat and clinician notes stored in browser LocalStorage.
-- Finish or cancel a session and persist its status.
-- Responsive Persian-first interface with English language context support.
+Ashkan Med is under active frontend development.
 
-**Demo limitation:** the room is a frontend simulation. It does not access a camera or microphone, establish WebRTC/video calls, send real-time messages, or connect to a healthcare provider. Do not enter real patient information.
+The current development scope includes appointment workflows, role-oriented dashboards, patient and clinic modules, access management, audit logging, and patient support.
 
+Some modules use browser-based demo persistence. Real authentication, server-side authorization, persistent database storage, external messaging, and production integrations are planned for the backend phase.
 
-## Stage 19 — Laboratory Management (Frontend demo)
+## Roadmap
 
-- Laboratory test catalog with sample type, category and demo pricing.
-- Clinician workflow for creating laboratory orders and selecting multiple tests.
-- Sample/order lifecycle: registered, collected, processing, resulted and cancelled.
-- Result entry with units, reference ranges and automatic high/low/in-range flagging.
-- Patient-facing results list and reference range display.
-- Browser LocalStorage persistence and demo-data disclaimer.
+The planned evolution of the platform includes:
 
-**Demo limitation:** no real laboratory integration, specimen barcode workflow, file upload storage, clinical interpretation, or backend synchronization is included.
+- [x] Modular React frontend foundation
+- [x] Responsive application interface
+- [x] Appointment management workflows
+- [x] Role-oriented dashboards
+- [x] Patient and clinic management interfaces
+- [x] Access control and permission management UI
+- [x] Audit log interface
+- [x] Patient support and ticket management
+- [ ] Notification center and smart reminders
+- [ ] Frontend quality assurance and stabilization
+- [ ] ASP.NET Core Web API integration
+- [ ] SQL Server database integration
+- [ ] Production authentication and authorization
+- [ ] Automated testing and deployment pipeline
 
+## Project Vision
 
-## Stage 20 — Pharmacy Management (Frontend demo)
+The long-term goal is to evolve Ashkan Med into a reliable, extensible healthcare platform that connects patients, medical professionals, and clinic administrators through a consistent digital experience.
 
-- Medicine catalog with generic name, category, form, strength, demo price and expiry.
-- Stock threshold alerts and near-expiry overview.
-- Stock intake/issue movements with insufficient-stock validation.
-- Prescription list integration and draft medicine availability matching.
-- Medicine handover request queue and demo status transitions.
-- Browser LocalStorage persistence and safety disclaimer.
+The architecture is being prepared for future integrations, including secure APIs, persistent data storage, notification providers, and additional healthcare workflows.
 
-**Demo limitation:** prescription-to-stock matching is by display name only; no dispensing verification, drug interaction checking, barcode scanning, real pricing, inventory backend or clinical approval is included.
+## License
 
+A formal open-source license has not yet been selected. All rights are reserved unless a license is added to this repository.
 
-## Stage 21 — Reports & Analytics
+---
 
-- Role-aware reports for patients, doctors, staff and administrators.
-- Date-range filters, appointment status breakdown and recent activity.
-- Financial totals, prescription/lab indicators, clinic and pharmacy inventory summaries.
-- CSV export (UTF-8 BOM) and browser print support.
-- Charts are rendered with native React/CSS; no chart dependency added.
-- Data remains demo/localStorage-based until the backend phase. Patient/doctor views apply basic ownership filters; this is not a security boundary.
-
-
-## Stage 22 — Settings & Personalization
-
-- Editable local profile preferences.
-- Persian/English language and RTL/LTR switching, light/dark theme, Jalali/Gregorian calendar preference.
-- Notification preferences for appointments, payments, prescriptions, labs, email, SMS and announcements.
-- Demo security preferences for sign-in alerts and two-step verification display.
-- Settings persist in browser LocalStorage. Profile/authentication and security changes are not server-backed and do not alter the authenticated identity in this frontend-only stage.
-
-
-## Stage 23 — Help Center & UX Polish
-
-- Searchable FAQ/help center with topic filters and role-neutral guidance.
-- Global command search opened with Ctrl/Cmd + K or the floating search control.
-- Navigation shortcuts to major modules, Help Center links in the public navigation and user portal.
-- Improved focus-visible states, responsive help layouts and accessible labels/expanded states.
-- Search/navigation are frontend-only; support contact and medical workflows are informational demo content.
-
-
-## Stage 24 — QA & Frontend Stabilization
-
-- Audited relative imports and route wiring.
-- Fixed Settings profile initialization to restore locally saved values when reopening Settings.
-- Removed a stray temporary source file.
-- Added `docs/QA-CHECKLIST.md` with automated checks, manual smoke tests and explicit verification limitations.
-- No backend/database was introduced; the frontend-first plan remains unchanged.
-
-
-## Stage 26 updates
-- Role-aware patient, doctor and administrator dashboards with relevant workflow shortcuts and appointment summaries.
-- Appointment records created while signed in now retain demo user ownership metadata for patient-specific filtering.
-- Added appointment persistence and tracking unit tests. Run `npm test` to execute the automated checks.
-
-### Doctor working schedule (Stage 28)
-Doctors can manage weekly working days, clinic hours, break times, appointment duration, slot capacity, and exceptional closed dates from the **برنامه کاری پزشک** section in their dashboard. Appointment slot generation uses these settings. This frontend demo stores schedules in browser LocalStorage; cross-device synchronization and transactional capacity enforcement are reserved for the backend phase.
-
-### Stage 29 — Clinic resources
-
-The admin and reception resource workspace is available at `#/resources` (also `#/rooms`). It supports room management, equipment metadata, clinic filtering, room allocation to an appointment/time, allocation release, and duplicate room/time conflict checks. Data is stored locally in the browser for this frontend prototype; server-side transactional enforcement is required before production multi-user use.
-
-## Stage 30 — Human Resources
-
-- Staff directory with create, edit, delete, branch, role, specialty, contact and active-status fields.
-- Weekly shift-day selection and leave registration/removal with duplicate-date validation.
-- Admin-only routes: `#/staff`, `#/employees`, and `#/hr`.
-- Staff data is currently stored in browser LocalStorage for demo use. Server-side authorization, audit history, payroll, and synchronization with appointment availability require the planned backend.
-- Automated coverage includes staff creation, filtering, validation, leave management, and deletion.
-"# ashkan-med" 
+<p align="center">
+  <strong>Built with a focus on clean architecture, thoughtful UX, and practical healthcare workflows.</strong>
+  <br />
+  <sub>Part of the Ashkan software project portfolio.</sub>
+</p>
